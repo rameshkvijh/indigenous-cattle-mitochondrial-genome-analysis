@@ -10,8 +10,8 @@ The study applies Response Surface Methodology (RSM) with a Box–Behnken design
 
 | File | Description |
 |---|---|
-| `RSM_Results.csv` | Box–Behnken design matrix containing 30 experimental runs, four input factors, and four corresponding response values. |
-| `ANOVA_Results.csv` | ANOVA and model adequacy statistics, including F-values, P-values, R², adjusted R², predicted R², and lack-of-fit results for the four response models. |
+| `experimental response values.csv` | Box–Behnken design matrix containing 30 experimental runs, four input factors, and four corresponding response values. |
+| `ANOVA.csv` | ANOVA and model adequacy statistics, including F-values, P-values, R², adjusted R², predicted R², and lack-of-fit results for the four response models. |
 
 ## Input Parameters
 
