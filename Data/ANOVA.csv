@@ -1,0 +1,5 @@
+Responses,F-value,P-value,Model,Lack of fit,R²,Adjusted R²,Predicted R²
+Protein Stability Resilience Index,673.71,<0.0001,Significant,Not significant,0.9984,0.9969,0.9932
+Adaptive Evolutionary Divergence Score,318.69,<0.0001,Significant,Not significant,0.9966,0.9935,0.9899
+Mitochondrial Translational Efficiency Factor,115.45,<0.0001,Significant,Not significant,0.9908,0.9822,0.9538
+Phylogenetic Clustering Confidence Level,146.3,<0.0001,Significant,Not significant,0.9927,0.9859,0.9727
